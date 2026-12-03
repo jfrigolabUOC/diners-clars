@@ -1,0 +1,372 @@
+/* =========================================================
+   Diners Clars · estils.css
+   Diseño "mobile first": primero el móvil, una sola columna.
+   ========================================================= */
+
+
+/* ---------- 1. Variables: los colores de los vídeos ---------- */
+:root {
+  --fons: #FAF8F3;       /* fondo blanco cálido */
+  --text: #1F2430;       /* casi negro */
+  --accent: #1F5FBF;     /* azul: enlaces, botones, títulos */
+  --verd: #1E7A45;       /* etiqueta «Exemple» */
+  --vermell: #B42318;    /* avisos y riesgo */
+  --groc: #F2C94C;       /* resaltar cifras clave */
+  --blanc: #FFFFFF;      /* fondo de las tarjetas */
+}
+
+
+/* ---------- 2. Base ---------- */
+
+/* El ancho incluye el padding y el borde (más fácil de calcular) */
+* {
+  box-sizing: border-box;
+}
+
+/* Desplazamiento suave al tocar los enlaces del menú */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--fons);
+  color: var(--text);
+  /* La fuente de los vídeos; si no carga, usa la del sistema */
+  font-family: "Atkinson Hyperlegible Next", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 1.0625rem;  /* 17 px */
+  line-height: 1.6;
+}
+
+
+/* ---------- 3. Contenedor: ancho máximo y márgenes ---------- */
+header,
+main,
+footer {
+  max-width: 40rem;      /* en pantallas grandes no pasa de ~640 px */
+  margin: 0 auto;        /* centrado */
+  padding: 1.25rem;      /* aire en los laterales del móvil */
+}
+
+
+/* ---------- 4. Títulos ---------- */
+h1,
+h2 {
+  color: var(--accent);
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 2rem;
+  margin: 0 0 0.25rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-top: 0;
+}
+
+h3 {
+  font-size: 1.125rem;
+  margin-bottom: 0.25rem;
+}
+
+
+/* ---------- 5. Enlaces ---------- */
+a {
+  color: var(--accent);
+  text-underline-offset: 0.2em;  /* subrayado algo separado del texto */
+}
+
+/* Contorno visible al navegar con teclado */
+a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+
+/* ---------- 6. Menú de navegación ---------- */
+nav ul {
+  list-style: none;      /* sin puntos */
+  padding: 0;
+  margin: 1rem 0 0;
+  display: flex;         /* elementos uno al lado del otro */
+  flex-wrap: wrap;       /* si no caben, bajan a la línea siguiente */
+  gap: 0.5rem;           /* espacio entre elementos */
+}
+
+nav a {
+  display: inline-block;
+  padding: 0.5rem 0.875rem;
+  min-height: 44px;      /* tamaño mínimo cómodo para el dedo */
+  border: 2px solid var(--accent);
+  border-radius: 999px;  /* forma de píldora */
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9375rem;
+}
+
+
+/* ---------- 7. Secciones ---------- */
+section {
+  margin-bottom: 1.5rem;
+  scroll-margin-top: 1rem;  /* al saltar con un ancla, deja un poco de aire arriba */
+}
+
+/* Tarjetas de los cinco vídeos y de la calculadora */
+.video,
+#calculadora {
+  background-color: var(--blanc);
+  border-left: 6px solid var(--accent);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+}
+
+/* Frase clave de cada vídeo */
+.idea-clau {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+/* Los enlaces de las tarjetas, cada uno en su línea */
+.video a {
+  display: block;
+  margin-top: 0.75rem;
+}
+
+
+/* ---------- 8. Elementos especiales ---------- */
+
+/* Etiqueta «Exemple» en verde, como en los vídeos */
+.exemple {
+  color: var(--verd);
+}
+
+/* Cifras clave resaltadas en amarillo */
+mark {
+  background-color: var(--groc);
+  color: var(--text);
+  padding: 0 0.25em;
+  border-radius: 0.25em;
+}
+
+/* Avisos: «no és assessorament», riesgo */
+.avis {
+  color: var(--vermell);
+  font-weight: 600;
+  border-left: 4px solid var(--vermell);
+  padding-left: 0.75rem;
+}
+
+/* Enlaces con aspecto de botón */
+.boto {
+  display: block;
+  text-align: center;
+  background-color: var(--accent);
+  color: var(--blanc);
+  text-decoration: none;
+  padding: 0.875rem 1rem;
+  min-height: 44px;
+  border-radius: 0.5rem;
+  /* Para que también sirva en un <button>, que trae estilos propios */
+  width: 100%;
+  border: none;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+
+/* ---------- 8b. Calculadora: formulario ---------- */
+
+/* Cada pareja etiqueta + campo */
+.camp {
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;            /* la etiqueta encima del campo */
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+input {
+  display: block;
+  width: 100%;               /* el campo ocupa todo el ancho */
+  font: inherit;             /* misma fuente y tamaño (17 px): el iPhone no hace zoom */
+  color: var(--text);
+  background-color: var(--fons);
+  padding: 0.625rem 0.75rem;
+  min-height: 44px;
+  border: 2px solid var(--text);
+  border-radius: 0.5rem;
+}
+
+input:focus-visible,
+.boto:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Texto de ayuda debajo de un campo */
+small {
+  display: block;
+  font-size: 0.9375rem;
+  margin-top: 0.25rem;
+}
+
+/* Caja de resultados */
+.resultat {
+  margin-top: 1.25rem;
+  padding: 1rem;
+  background-color: var(--fons);
+  border-radius: 0.5rem;
+}
+
+.resultat p {
+  margin: 0.25rem 0;
+}
+
+output {
+  font-weight: 700;
+}
+
+/* El total final, destacado como una cifra clave */
+.total output {
+  background-color: var(--groc);
+  padding: 0 0.25em;
+  border-radius: 0.25em;
+}
+
+
+/* ---------- 9. Pie de página ---------- */
+footer {
+  font-size: 0.9375rem;
+  border-top: 1px solid var(--text);
+}
+
+
+/* ---------- 9b. Enlace «Salta al contingut» ---------- */
+/* Escondido fuera de la pantalla; aparece al llegar con la tecla Tab */
+.salta {
+  position: absolute;
+  left: 1rem;
+  top: -10rem;
+  background-color: var(--accent);
+  color: var(--blanc);
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  font-weight: 700;
+  z-index: 10;
+}
+
+.salta:focus {
+  top: 1rem;
+}
+
+
+/* ---------- 10. Pantallas grandes (tableta y ordenador) ---------- */
+/* Todo lo de dentro solo se aplica si la pantalla mide 48rem (768 px) o más */
+@media (min-width: 48rem) {
+
+  body {
+    font-size: 1.125rem;        /* 18 px: en pantalla grande se lee desde más lejos */
+  }
+
+  header,
+  main,
+  footer {
+    max-width: 46rem;
+    padding: 2rem;
+  }
+
+  h1 {
+    font-size: 2.75rem;
+  }
+
+  .video,
+  #calculadora {
+    padding: 2rem;
+  }
+
+  /* Los botones ya no ocupan todo el ancho */
+  .boto,
+  .video .boto {
+    display: inline-block;
+    width: auto;
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+
+  /* Formulario en dos columnas */
+  #form-calculadora {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 1.5rem;
+  }
+
+  /* El botón ocupa las dos columnas */
+  #form-calculadora .boto {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+}
+
+
+/* ---------- 10b. Pantallas muy grandes (ordenador) ---------- */
+/* A partir de 64rem (1024 px): tarjetas en dos columnas */
+@media (min-width: 64rem) {
+
+  header,
+  main,
+  footer {
+    max-width: 72rem;           /* ~1150 px: aprovechamos el ancho */
+  }
+
+  /* El contenido se convierte en una cuadrícula de dos columnas */
+  main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+  }
+
+  /* Por defecto, cada sección ocupa las dos columnas... */
+  main > section {
+    grid-column: 1 / -1;
+    margin-bottom: 0;           /* el espacio ya lo pone el gap */
+  }
+
+  /* ...menos los vídeos V1-V4, que van de dos en dos */
+  main > .video {
+    grid-column: auto;
+  }
+
+  /* El V5 se queda solo en su fila: ocupa las dos columnas */
+  main > #consells-enganyosos {
+    grid-column: 1 / -1;
+  }
+
+  /* Las líneas de texto no pasan de ~70 caracteres */
+  main p,
+  main li {
+    max-width: 70ch;
+  }
+
+  /* Calculadora: los cuatro campos en una sola fila */
+  #form-calculadora {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .resultat {
+    max-width: 40rem;
+  }
+}
+
+
+/* ---------- 11. Accesibilidad: menos movimiento ---------- */
+/* Si la persona ha pedido "reducir movimiento" en su móvil, quitamos el desplazamiento suave */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
