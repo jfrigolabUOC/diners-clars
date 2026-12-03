@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <!-- Codificación: permite escribir à, è, ç, l·l sin problemas -->
+  <meta charset="UTF-8">
+  <!-- Imprescindible para el móvil: usa el ancho real de la pantalla -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diners Clars · Educació financera per a joves</title>
+  <meta name="description" content="Pàgina de suport de la sèrie de vídeos Diners Clars: inflació, interès compost, fons d'emergència, diversificació i consells enganyosos.">
+  <!-- Vista previa al compartir el enlace (WhatsApp, Telegram, redes) -->
+  <meta property="og:title" content="Diners Clars · Educació financera per a joves">
+  <meta property="og:description" content="Idees clau, fonts oficials i una calculadora d'interès compost.">
+  <meta property="og:type" content="website">
+  <!-- Color de la barra del navegador en Android -->
+  <meta name="theme-color" content="#1F5FBF">
+  <!-- Tipografía de los vídeos: Atkinson Hyperlegible Next (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&display=swap">
+  <!-- Hoja de estilos propia (siempre después de la fuente) -->
+  <link rel="stylesheet" href="css/estils.css">
+  <!-- JavaScript de la calculadora. "defer": se ejecuta cuando el HTML ya está cargado -->
+  <script src="js/calculadora.js" defer></script>
+</head>
+<body>
+
+  <!-- Enlace para saltar el menú (solo aparece al navegar con teclado) -->
+  <a href="#contingut" class="salta">Salta al contingut</a>
+
+  <!-- ===== CABECERA ===== -->
+  <header id="inici">
+    <h1>Diners Clars</h1>
+    <p>Educació financera clara, sense promeses de fer-te ric.</p>
+
+    <nav aria-label="Seccions de la pàgina">
+      <ul>
+        <li><a href="#inflacio">Inflació</a></li>
+        <li><a href="#interes-compost">Interès compost</a></li>
+        <li><a href="#fons-emergencia">Fons d'emergència</a></li>
+        <li><a href="#diversificacio">Diversificació</a></li>
+        <li><a href="#consells-enganyosos">Consells enganyosos</a></li>
+        <li><a href="#calculadora">Calculadora</a></li>
+        <li><a href="#fonts">Fonts</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== CONTENIDO PRINCIPAL ===== -->
+  <main id="contingut">
+
+    <!-- Presentación -->
+    <section id="que-es">
+      <h2>Què és Diners Clars?</h2>
+      <p>Cinc vídeos curts en català per entendre els diners quan comences a cobrar: què passa amb els diners parats, com creixen amb el temps, per què cal un coixí, com repartir el risc i com detectar els enganys.</p>
+      <p>Aquí tens, per a cada vídeo, la idea clau, una acció que pots fer avui i les fonts oficials.</p>
+      <p class="avis">Això no és assessorament financer. És informació general per ajudar-te a decidir pel teu compte.</p>
+    </section>
+
+    <!-- V1 -->
+    <section id="inflacio" class="video">
+      <h2>Diners parats i inflació</h2>
+      <p class="idea-clau">Els diners parats no creixen: s'encongeixen.</p>
+      <p>La inflació és la pujada general dels preus. Si els preus pugen i els teus diners es queden igual, amb els mateixos euros et pots comprar menys coses.</p>
+      <p><strong class="exemple">Exemple:</strong> guardes 50 € per a l'entrada d'un concert que val 50 €. L'any vinent, la mateixa entrada val <mark>55 €</mark>. Continues tenint 50 €, però ja no t'arriba.</p>
+      <h3>Què pots fer avui</h3>
+      <p>Mira quant tens al compte que no has tocat en mig any i pregunta't quant en necessites tenir a mà. És el primer pas per decidir què en fas.</p>
+      <a href="https://www.ine.es/dyngs/IPC/es/index.htm?cid=1425" target="_blank" rel="noopener">Vols saber-ne més? Consulta l'IPC a l'INE</a>
+    </section>
+
+    <!-- V2 -->
+    <section id="interes-compost" class="video">
+      <h2>Interès compost</h2>
+      <p class="idea-clau">Com més temps, més creix la bola de neu.</p>
+      <p>L'interès compost vol dir que els beneficis generen més beneficis: cada any el percentatge es calcula sobre el que ja tens, no només sobre el que vas posar al principi.</p>
+      <p><strong class="exemple">Exemple:</strong> poses 100 € i el primer any et donen un 10 %: en tens 110. L'any següent, el 10 % es calcula sobre 110: en tens <mark>121</mark>. Aquest euro de més és l'interès compost.</p>
+      <h3>Què pots fer avui</h3>
+      <p>Prova la calculadora amb els teus números i mira què canvia si comences abans. Recorda: cap rendiment està garantit, i on hi ha més benefici possible també hi ha més risc.</p>
+      <!-- Enlace directo a la calculadora, que está más abajo -->
+      <a href="#calculadora" class="boto">Prova la calculadora</a>
+      <a href="https://www.cnmv.es/DocPortal/Publicaciones/Guias/CompetenciasBasicasParaInversores.pdf" target="_blank" rel="noopener">Vols saber-ne més? Guia de la CNMV (PDF)</a>
+    </section>
+
+    <!-- V3 -->
+    <section id="fons-emergencia" class="video">
+      <h2>Fons d'emergència</h2>
+      <p class="idea-clau">Primer el coixí, després la inversió.</p>
+      <p>Si no tens res apartat i et surt un imprevist, has d'endeutar-te o vendre el que tens invertit, encara que sigui el pitjor moment. El coixí són diners apartats, fàcils de treure i que no pugen ni baixen.</p>
+      <p><strong class="exemple">Exemple:</strong> tens 500 € invertits. Un mes baixen a 400 € i, just llavors, necessites 300 € per arreglar el mòbil. Has de vendre quan valen menys.</p>
+      <h3>Què pots fer avui</h3>
+      <p>Fes la llista de les teves despeses bàsiques d'un mes: lloguer o aportació a casa, menjar, transport, mòbil i factures. La recomanació habitual és que el teu coixí sigui d'entre <mark>3 i 6 mesos</mark> d'aquestes despeses, en un compte a part.</p>
+      <a href="#fonts">Vols saber-ne més? Mira les fonts</a>
+    </section>
+
+    <!-- V4 -->
+    <section id="diversificacio" class="video">
+      <h2>Risc i diversificació</h2>
+      <p class="idea-clau">No ho posis tot al mateix lloc.</p>
+      <p>Diversificar és repartir els diners entre diverses coses perquè un sol cop no t'enfonsi. Redueix el risc, però no l'elimina.</p>
+      <p><strong class="exemple">Exemple:</strong> poses 100 € en una sola empresa i tanca: et quedes amb 0 €. Si els reparteixes en deu empreses de 10 € i en tanca una, et queden <mark>90 €</mark>.</p>
+      <h3>Què pots fer avui</h3>
+      <p>Abans d'invertir, fes-te dues preguntes: si baixa, quant puc perdre? Depèn tot d'una sola cosa?</p>
+      <a href="https://www.cnmv.es/TutorialesInversores/DecisionesInversion/02_CNMV_accesible/020102.htm" target="_blank" rel="noopener">Vols saber-ne més? Tutorial de la CNMV</a>
+    </section>
+
+    <!-- V5 -->
+    <section id="consells-enganyosos" class="video">
+      <h2>Consells enganyosos</h2>
+      <p class="idea-clau">Si et prometen diners fàcils, l'únic segur és que algú en guanyarà. I no seràs tu.</p>
+      <p>A les xarxes, grups i vídeos prometen beneficis segurs i ràpids. Vigila aquestes tres alertes:</p>
+      <ol>
+        <li>Et prometen <strong>beneficis segurs</strong>.</li>
+        <li>Et posen <strong>pressa</strong> per decidir.</li>
+        <li><strong>T'escriuen ells primer</strong>, per xat o en grups.</li>
+      </ol>
+      <p>On hi ha més benefici possible, hi ha més risc. Si et diuen que no n'hi ha, t'estan enganyant.</p>
+      <h3>Què pots fer avui</h3>
+      <p>Abans de posar-hi un euro, busca l'empresa a la web de la CNMV. Si no està registrada o surt a les advertències, no és per a tu.</p>
+      <a href="https://www.cnmv.es/portal/advertencias?lang=ca" target="_blank" rel="noopener" class="boto">Comprova una empresa a la CNMV</a>
+    </section>
+
+    <!-- Calculadora (formulario en la fase 4, JavaScript en la fase 5) -->
+    <section id="calculadora">
+      <h2>Calculadora d'interès compost</h2>
+      <p>Posa-hi els teus números i mira com podrien créixer els teus estalvis amb el temps.</p>
+      <form id="form-calculadora">
+
+        <!-- Campo 1 -->
+        <div class="camp">
+          <label for="inicial">Aportació inicial (€)</label>
+          <input type="number" id="inicial" name="inicial"
+                 inputmode="decimal" min="0" step="any" value="100" required
+                 aria-describedby="ajuda-inicial">
+          <small id="ajuda-inicial">Els diners que hi poses el primer dia. Si no en tens, posa 0.</small>
+        </div>
+
+        <!-- Campo 2 -->
+        <div class="camp">
+          <label for="mensual">Aportació cada mes (€)</label>
+          <input type="number" id="mensual" name="mensual"
+                 inputmode="decimal" min="0" step="any" value="50" required
+                 aria-describedby="ajuda-mensual">
+          <small id="ajuda-mensual">El que afegeixes cada mes. Només diners que no necessitaràs aviat.</small>
+        </div>
+
+        <!-- Campo 3, con texto de ayuda -->
+        <div class="camp">
+          <label for="interes">Interès anual estimat (%)</label>
+          <input type="number" id="interes" name="interes"
+                 inputmode="decimal" min="0" max="20" step="any" value="5" required
+                 aria-describedby="ajuda-interes">
+          <small id="ajuda-interes">És una suposició, no una promesa: cap rendiment està garantit. Prova'n diversos (per exemple 2, 5 i 7).</small>
+        </div>
+
+        <!-- Campo 4 -->
+        <div class="camp">
+          <label for="anys">Anys</label>
+          <input type="number" id="anys" name="anys"
+                 inputmode="numeric" min="1" max="60" step="1" value="20" required
+                 aria-describedby="ajuda-anys">
+          <small id="ajuda-anys">Quant de temps deixes créixer els diners.</small>
+        </div>
+
+        <button type="submit" class="boto">Calcula</button>
+      </form>
+
+      <!-- Resultados: el JavaScript (fase 5) escribirá aquí los números -->
+      <div class="resultat" aria-live="polite">
+        <p>Total que hi poses: <output id="total-aportat">–</output></p>
+        <p>Guanyat per l'interès: <output id="total-interes">–</output></p>
+        <p class="total">Total al final: <output id="total-final">–</output></p>
+      </div>
+      <!-- Solo se ve si el navegador tiene JavaScript desactivado -->
+      <noscript>
+        <p class="avis">Per fer servir la calculadora cal tenir JavaScript activat.</p>
+      </noscript>
+
+      <p class="avis">Resultat orientatiu: no és una rendibilitat garantida i no inclou inflació, comissions ni impostos. A més, suposa que cada any creix igual, però a la realitat hi ha anys dolents en què es perden diners.</p>
+      <p><small>Càlcul prudent: l'interès s'aplica un cop l'any i les aportacions de cada any es compten al final de l'any.</small></p>
+    </section>
+
+    <!-- Fuentes -->
+    <section id="fonts">
+      <h2>Fonts</h2>
+      <p>Consultades el desembre de 2026.</p>
+      <ul>
+        <li><a href="https://www.ine.es/dyngs/IPC/es/index.htm?cid=1425" target="_blank" rel="noopener">INE · L'IPC en un clic</a> (inflació, V1)</li>
+        <li><a href="https://www.ine.es/varipc/index.do" target="_blank" rel="noopener">INE · Càlcul de variacions de l'IPC</a> (inflació, V1)</li>
+        <li><a href="https://www.cnmv.es/DocPortal/Publicaciones/Guias/CompetenciasBasicasParaInversores.pdf" target="_blank" rel="noopener">CNMV · Competencias básicas para inversores (PDF)</a> (interès compost i diversificació, V2 i V4)</li>
+        <li><a href="https://cnmv.es/DocPortal/Publicaciones/Guias/Guia_50_preguntas.pdf" target="_blank" rel="noopener">CNMV · 50 preguntas y respuestas básicas sobre inversión (PDF)</a> (risc i rendibilitat, V2 i V5)</li>
+        <li>Fons d'emergència de 3 a 6 mesos de despeses: és una recomanació habitual en educació financera, no una xifra oficial (V3)</li>
+        <li><a href="https://www.cnmv.es/TutorialesInversores/DecisionesInversion/02_CNMV_accesible/020102.htm" target="_blank" rel="noopener">CNMV · Tutorial «El momento de decidir»</a> (diversificació, V4)</li>
+        <li><a href="https://www.cnmv.es/portal/advertencias?lang=ca" target="_blank" rel="noopener">CNMV · Advertiments al públic</a> (entitats no autoritzades, V5)</li>
+      </ul>
+    </section>
+
+    <!-- Transparencia sobre la IA -->
+    <section id="ia">
+      <h2>Com hem fet servir la IA</h2>
+      <ul>
+        <li>La IA ha ajudat a preparar els guions, les imatges, l'animació i aquesta pàgina. Tot ho ha revisat una persona.</li>
+        <li>La veu en off és real, no generada.</li>
+        <li>No hi ha cap persona generada amb IA.</li>
+        <li>Les xifres reals tenen font oficial. Els exemples amb números inventats porten l'etiqueta «Exemple».</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- ===== PIE DE PÁGINA ===== -->
+  <footer>
+    <p>Diners Clars · Joel Frigola Bondarev · Actualitzat: desembre de 2026</p>
+    <!-- Licencia Creative Commons -->
+    <p>Contingut sota llicència
+      <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca" rel="license noopener" target="_blank">CC BY-NC-SA 4.0</a>:
+      pots compartir-lo i adaptar-lo citant l'autor, sense ús comercial i amb la mateixa llicència.</p>
+    <a href="#inici">Torna a dalt</a>
+  </footer>
+
+</body>
+</html>
