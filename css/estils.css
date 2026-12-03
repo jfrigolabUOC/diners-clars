@@ -59,6 +59,16 @@ h2 {
 h1 {
   font-size: 2rem;
   margin: 0 0 0.25rem;
+  /* Logo y nombre en la misma línea, centrados en vertical */
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* Logo de la cabecera */
+.logo {
+  width: 3.5rem;            /* 56 px en el móvil */
+  height: auto;             /* mantiene la proporción */
 }
 
 h2 {
@@ -282,6 +292,10 @@ footer {
 
   h1 {
     font-size: 2.75rem;
+  }
+
+  .logo {
+    width: 4.5rem;          /* 72 px en pantallas grandes */
   }
 
   .video,

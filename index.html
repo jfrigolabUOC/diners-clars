@@ -13,6 +13,9 @@
   <meta property="og:type" content="website">
   <!-- Color de la barra del navegador en Android -->
   <meta name="theme-color" content="#1F5FBF">
+  <!-- Icono de la pestaña y del acceso directo en el móvil -->
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   <!-- Tipografía de los vídeos: Atkinson Hyperlegible Next (Google Fonts) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,7 +32,11 @@
 
   <!-- ===== CABECERA ===== -->
   <header id="inici">
-    <h1>Diners Clars</h1>
+    <h1>
+      <!-- alt vacío: el logo es decorativo, el nombre ya está escrito al lado -->
+      <img src="img/logo.png" alt="" width="64" height="64" class="logo">
+      Diners Clars
+    </h1>
     <p>Educació financera clara, sense promeses de fer-te ric.</p>
 
     <nav aria-label="Seccions de la pàgina">
